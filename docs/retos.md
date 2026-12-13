@@ -3,7 +3,7 @@
 Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y se anota cualquier decisión en `decisiones.md`.
 
 ## Nivel 1: Conocer los datos
-- [ ] **R1.** ¿Cuántas ventas, unidades e ingresos hay en total?
+- [x] ✅ **R1.** ¿Cuántas ventas, unidades e ingresos hay en total?
 - [ ] **R2.** Ingreso y ganancia por categoría. ¿Cuál deja más ganancia?
 - [ ] **R3.** Los 10 productos que más ganancia dejan.
 - [ ] **R4.** Ventas por mes. ¿Se ve alguna temporada?
