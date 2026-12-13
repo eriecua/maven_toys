@@ -1,0 +1,11 @@
+# Registro de decisiones
+
+Una línea por decisión: **qué** decidí y **por qué**. Se escribe mientras se trabaja, no al final.
+
+| # | Fecha | Decisión | Por qué |
+|---|---|---|---|
+| 1 | 2026-12-13 | Usar SQLite para preparar y analizar, y Power BI para presentar | Ya está instalado, la base queda en un solo archivo; el SQL es casi igual en otros motores |
+| 2 | 2026-12-13 | Una sola pregunta de negocio: qué reponer, dónde y cuánto | Una respuesta accionable vale más que describir todo |
+| 3 | 2026-12-13 | Precios convertidos de texto a número | Venían como "$9.99 " y no se podía calcular |
+| 4 | | Fecha de la foto del inventario: _(pendiente)_ | |
+| 5 | | Combinaciones vendidas sin fila de inventario: _(pendiente)_ | |

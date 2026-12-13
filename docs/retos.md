@@ -1,0 +1,24 @@
+# Hoja de ruta: retos SQL
+
+Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y se anota cualquier decisión en `decisiones.md`.
+
+## Nivel 1: Conocer los datos
+- [ ] **R1.** ¿Cuántas ventas, unidades e ingresos hay en total?
+- [ ] **R2.** Ingreso y ganancia por categoría. ¿Cuál deja más ganancia?
+- [ ] **R3.** Los 10 productos que más ganancia dejan.
+- [ ] **R4.** Ventas por mes. ¿Se ve alguna temporada?
+
+## Nivel 2: El inventario
+- [ ] **R5.** ¿Cuánto dinero hay en inventario (al costo)? Total y por categoría.
+- [ ] **R6.** ¿Qué combinaciones tienda-producto tienen stock en cero?
+- [ ] **R7.** Productos con más tiendas agotadas.
+
+## Nivel 3: La respuesta de negocio
+- [ ] **R8.** Venta diaria promedio por tienda y producto (últimos N días).
+- [ ] **R9.** Días de cobertura = stock ÷ venta diaria.
+- [ ] **R10.** Clasificar: Reponer / OK / Exceso.
+- [ ] **R11.** Costo de reponer y venta en riesgo → **tabla final** `outputs/lista_reposicion.csv`.
+
+## Nivel 4: Presentar
+- [ ] **R12.** Exportar tablas finales y armar el dashboard (2 páginas).
+- [ ] **R13.** Completar el README con la respuesta en números.
