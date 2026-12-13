@@ -1,0 +1,4 @@
+outputs/*.csv
+!outputs/lista_reposicion.csv
+*.tmp
+.DS_Store
