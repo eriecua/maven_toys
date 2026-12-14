@@ -6,7 +6,7 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 - [x] ✅ **R1.** ¿Cuántas ventas, unidades e ingresos hay en total?
 - [x] ✅ **R2.** Ingreso y ganancia por categoría. ¿Cuál deja más ganancia?
 - [x] ✅ **R3.** Los 10 productos que más ganancia dejan.
-- [ ] **R4.** Ventas por mes. ¿Se ve alguna temporada?
+- [x] ✅ **R4.** Ventas por mes. ¿Se ve alguna temporada?
 
 ## Nivel 2: El inventario
 - [ ] **R5.** ¿Cuánto dinero hay en inventario (al costo)? Total y por categoría.
