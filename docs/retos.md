@@ -10,7 +10,7 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 
 ## Nivel 2: El inventario
 - [x] ✅ **R5.** ¿Cuánto dinero hay en inventario (al costo)? Total y por categoría.
-- [ ] **R6.** ¿Qué combinaciones tienda-producto tienen stock en cero?
+- [x] ✅ **R6.** ¿Qué combinaciones tienda-producto tienen stock en cero?
 - [ ] **R7.** Productos con más tiendas agotadas.
 
 ## Nivel 3: La respuesta de negocio
