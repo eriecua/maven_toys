@@ -9,7 +9,7 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 - [x] ✅ **R4.** Ventas por mes. ¿Se ve alguna temporada?
 
 ## Nivel 2: El inventario
-- [ ] **R5.** ¿Cuánto dinero hay en inventario (al costo)? Total y por categoría.
+- [x] ✅ **R5.** ¿Cuánto dinero hay en inventario (al costo)? Total y por categoría.
 - [ ] **R6.** ¿Qué combinaciones tienda-producto tienen stock en cero?
 - [ ] **R7.** Productos con más tiendas agotadas.
 
