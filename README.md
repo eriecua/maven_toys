@@ -1,6 +1,6 @@
 # Maven Toys: qué reponer, dónde y cuánto
 
-> 🚧 Proyecto en construcción. Las secciones marcadas con *(pendiente)* se completan al final.
+> Proyecto en construcción. Las secciones marcadas con *(pendiente)* se completan al final.
 
 ## Problema
 Maven Toys es una cadena ficticia de 50 jugueterías en México.
