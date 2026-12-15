@@ -13,8 +13,7 @@
 
 SELECT
     st.store_name      AS tienda,      -- La tienda
-    p.product_name     AS producto,    -- El producto agotado
-    i.stock_on_hand    AS stock        -- Siempre 0 (por el filtro)
+    p.product_name     AS producto     -- El producto agotado
 FROM stores st                                         -- De las tiendas
 JOIN inventory i ON st.store_id = i.store_id           -- Conectadas con su inventario
 JOIN products p  ON i.product_id = p.product_id        -- Y con el nombre del producto
