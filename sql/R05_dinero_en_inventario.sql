@@ -16,3 +16,18 @@ SELECT
     SUM(i.stock_on_hand * p.product_cost)   AS total_inventario   -- Stock × costo, sumado
 FROM inventory i                                                  -- Del inventario
 JOIN products p ON i.product_id = p.product_id;                   -- Conectado con su producto
+
+-- Parte 2: por categoría
+-- En español: "Por cada categoría, multiplica stock × costo, súmalo y
+--              ordénalo de mayor a menor."
+-- Hallazgo: Toys tiene más dinero en inventario ($99,861, 33 %);
+--           Electronics el que menos ($30,706, 10 %).
+--           Días de cobertura (vs. costo vendido promedio jul-sep 2023):
+--           Toys y Art & Crafts ~15 días, Sports 18, Electronics 19, Games 25.
+SELECT
+    p.product_category                      AS categoria,    -- La categoría
+    SUM(i.stock_on_hand * p.product_cost)   AS inventario    -- Stock × costo, sumado
+FROM inventory i                                             -- Del inventario
+JOIN products p ON i.product_id = p.product_id               -- Conectado con su producto
+GROUP BY p.product_category                                  -- Un montón por categoría
+ORDER BY inventario DESC;                                    -- De mayor a menor
