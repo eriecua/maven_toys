@@ -8,4 +8,5 @@ Una línea por decisión: **qué** decidí y **por qué**. Se escribe mientras s
 | 2 | 2026-12-13 | Una sola pregunta de negocio: qué reponer, dónde y cuánto | Una respuesta accionable vale más que describir todo |
 | 3 | 2026-12-13 | Precios convertidos de texto a número | Venían como "$9.99 " y no se podía calcular |
 | 4 | | Fecha de la foto del inventario: _(pendiente)_ | |
+| 6 | 2026-12-16 | Venta diaria = unidades de jul–sep 2023 ÷ 92 días | Son los meses más recientes; usar todo el periodo mezclaría 2022, que vendió 31 % menos |
 | 5 | | Combinaciones vendidas sin fila de inventario: _(pendiente)_ | |

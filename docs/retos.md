@@ -14,7 +14,7 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 - [x] ✅ **R7.** Productos con más tiendas agotadas.
 
 ## Nivel 3: La respuesta de negocio
-- [ ] **R8.** Venta diaria promedio por tienda y producto (últimos N días).
+- [x] ✅ **R8.** Venta diaria promedio por tienda y producto (últimos N días).
 - [ ] **R9.** Días de cobertura = stock ÷ venta diaria.
 - [ ] **R10.** Clasificar: Reponer / OK / Exceso.
 - [ ] **R11.** Costo de reponer y venta en riesgo → **tabla final** `outputs/lista_reposicion.csv`.
