@@ -11,5 +11,7 @@ Cada métrica que se use en el proyecto se define aquí **antes** de calcularla.
 | Dinero en inventario (al costo) | `stock_on_hand × product_cost` | Lo que la empresa tiene "parado" |
 | Venta diaria promedio | `unidades vendidas en jul–sep 2023 ÷ 92` | Por tienda y producto |
 | Días de cobertura | `stock_on_hand ÷ venta diaria promedio` | Cuántos días aguanta el stock |
-| Reponer | días de cobertura `<` _X_ | _X por decidir_ |
-| Exceso | días de cobertura `>` _Y_ | _Y por decidir_ |
+| Reponer ya | días de cobertura `≤ 7` | Incluye los agotados (0 días) |
+| Pedir pronto | días de cobertura `> 7` y `≤ 14` | Se pide con una semana de antelación |
+| OK | días de cobertura `> 14` y `≤ 90` | |
+| Exceso | días de cobertura `> 90` | Dinero parado |
