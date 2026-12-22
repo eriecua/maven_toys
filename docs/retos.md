@@ -21,4 +21,4 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 
 ## Nivel 4: Presentar
 - [ ] **R12.** Exportar tablas finales y armar el dashboard (2 páginas).
-- [ ] **R13.** Completar el README con la respuesta en números.
+- [x] ✅ **R13.** Completar el README con la respuesta en números.

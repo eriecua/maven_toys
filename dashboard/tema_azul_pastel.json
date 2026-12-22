@@ -1,0 +1,42 @@
+{
+  "name": "Azul pastel Maven",
+  "dataColors": ["#5B7FB8", "#88A7D5", "#ABC3E5", "#CCDDF2", "#3D5F99", "#6F93C9", "#9AB5DD", "#BCD1EC"],
+  "background": "#FFFFFF",
+  "foreground": "#24365C",
+  "tableAccent": "#3D5F99",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontColor": { "solid": { "color": "#24365C" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F5F8FD" } }, "transparency": 0 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#C6D8F2" } }, "transparency": 0 }]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#DFE9F8" } }, "transparency": 0 }],
+        "fillCustom": [{ "$id": "default", "show": true, "fillColor": { "solid": { "color": "#DFE9F8" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#DFE9F8" } }, "transparency": 0 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "backColor": { "solid": { "color": "#DFE9F8" } }, "fontColor": { "solid": { "color": "#24365C" } } }],
+        "values": [{ "backColorPrimary": { "solid": { "color": "#FFFFFF" } }, "backColorSecondary": { "solid": { "color": "#F5F8FD" } } }],
+        "total": [{ "backColor": { "solid": { "color": "#DFE9F8" } }, "fontColor": { "solid": { "color": "#24365C" } } }]
+      }
+    }
+  }
+}
