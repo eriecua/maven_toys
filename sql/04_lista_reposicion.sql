@@ -1,5 +1,5 @@
 -- =====================================================================
--- R11_lista_reposicion.sql
+-- 04_lista_reposicion.sql
 -- Pregunta de negocio: ¿Qué productos, en qué tiendas, debo reponer primero
 --                      según la ganancia que pierdo al día si faltan, y
 --                      cuánto cuesta reponer cada uno?

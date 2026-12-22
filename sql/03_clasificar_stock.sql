@@ -1,8 +1,8 @@
 -- =====================================================================
--- R10_clasificar_stock.sql
+-- 03_clasificar_stock.sql
 -- Pregunta de negocio: ¿Qué tengo que pedir, qué está bien y dónde estoy
 --                      comprando de más?
--- Tablas: inventory + venta (CTE con la venta diaria del R08)
+-- Tablas: inventory + venta (CTE con la venta diaria de 02_venta_diaria.sql)
 -- Resultado esperado: cada renglón es un producto en una tienda, con su
 --                     etiqueta de acción.
 -- Nuevo: CASE WHEN = revisa las reglas de arriba abajo y se queda con la

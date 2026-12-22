@@ -1,5 +1,5 @@
 -- =====================================================================
--- R08_venta_diaria.sql
+-- 02_venta_diaria.sql
 -- Pregunta de negocio: ¿Cuántas unidades vende cada producto en cada tienda
 --                      por día, en promedio?
 -- Tablas: sales, products, stores (2 JOIN)

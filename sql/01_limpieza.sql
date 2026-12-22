@@ -1,5 +1,5 @@
 -- =====================================================================
--- 01_carga_y_limpieza.sql
+-- 01_limpieza.sql
 -- Pregunta: ¿Cómo paso de los CSV crudos a tablas limpias y consultables?
 --
 -- Antes de correrlo: en DB Browser for SQLite, importar los CSV de data/raw

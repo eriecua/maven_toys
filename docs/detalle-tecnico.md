@@ -42,7 +42,7 @@
 | Fecha de la foto del inventario | El dataset no la dice; se asume posterior a la última venta |
 
 Limpieza aplicada: los precios venían como texto (`"$9.99 "`) y las fechas como `M/D/YYYY`.
-Ver [01_carga_y_limpieza.sql](../sql/01_carga_y_limpieza.sql).
+Ver [01_limpieza.sql](../sql/01_limpieza.sql).
 
 ## Tablas
 
