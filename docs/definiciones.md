@@ -15,3 +15,6 @@ Cada métrica que se use en el proyecto se define aquí **antes** de calcularla.
 | Pedir pronto | días de cobertura `> 7` y `≤ 14` | Se pide con una semana de antelación |
 | OK | días de cobertura `> 14` y `≤ 90` | |
 | Exceso | días de cobertura `> 90` | Dinero parado |
+| Unidades a pedir | `(venta diaria × 30) − stock_on_hand` | Redondeado hacia arriba; si da negativo, 0 |
+| Costo de reponer | `unidades a pedir × product_cost` | |
+| Ganancia perdida al día | `venta diaria × (product_price − product_cost)` | Lo que se deja de ganar si falta el producto |
