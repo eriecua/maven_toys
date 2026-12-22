@@ -2,10 +2,9 @@
 -- 01_carga_y_limpieza.sql
 -- Pregunta: ¿Cómo paso de los CSV crudos a tablas limpias y consultables?
 --
--- Estado: data/maven_toys.db YA viene con todo esto hecho.
--- Las tablas raw_products y raw_calendar se dejaron en la base tal como
--- venían del CSV, para que puedas ver (y volver a correr) la limpieza.
--- Las demás tablas (stores, sales, inventory) venían limpias y se cargaron directo.
+-- Antes de correrlo: en DB Browser for SQLite, importar los CSV de data/raw
+--                    como tablas: stores, sales, inventory, raw_products y
+--                    raw_calendar. Las tres primeras ya vienen limpias.
 -- Se corre en DB Browser for SQLite > pestaña "Ejecutar SQL".
 -- =====================================================================
 

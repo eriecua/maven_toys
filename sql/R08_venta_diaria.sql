@@ -4,7 +4,7 @@
 --                      por día, en promedio?
 -- Tablas: sales, products, stores (2 JOIN)
 -- Decisión: periodo = últimos 3 meses (2023-07-01 a 2023-09-30 = 92 días),
---           porque reflejan cómo se vende ahora (ver docs/decisiones.md).
+--           porque reflejan cómo se vende ahora (ver docs/detalle-tecnico.md).
 -- ¿Una fila por qué? → Una fila por tienda + producto → GROUP BY con 2 columnas.
 -- En español: "Por cada tienda y producto, suma las unidades vendidas desde
 --              julio 2023 y divídelas para 92 días."

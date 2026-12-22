@@ -1,64 +1,92 @@
-# Maven Toys: qué reponer, dónde y cuánto
+# Saber qué juguetes reponer primero
 
-Maven Toys es una cadena ficticia de 50 jugueterías en México.
-**Pregunta de negocio:** ¿qué productos hay que reponer primero, en qué tiendas, y cuánto dinero está parado en inventario?
+Este proyecto ordena el inventario de 50 jugueterías con SQL y Power BI.
+La empresa, Maven Toys, es ficticia.
+El panel muestra qué falta, en qué tienda y cuánto cuesta reponerlo.
 
-## Respuesta 🎯
+## Problema
 
-- **371 reposiciones urgentes** (producto en tienda con stock para 7 días o menos; 77 ya están en cero).
-- Reponerlas hasta tener 30 días de stock cuesta **$163,410** (19,068 unidades).
-- Mientras no se repongan, hay **$2,229 de ganancia en riesgo cada día**.
-- **5 productos concentran la mitad de ese riesgo:** Colorbuds, Playfoam, Barrel O' Slime, Etch A Sketch y Lego Bricks.
-- En total hay **$300,210 parados en inventario** (al costo).
-
-**Recomendación:** empezar por Colorbuds. Son 15 de las 371 reposiciones y el 16 % de la ganancia en riesgo.
-
-![Dashboard de reposición](dashboard/dashboard.png)
-
-La lista completa, ordenada por lo que más duele, está en [outputs/lista_reposicion.csv](outputs/lista_reposicion.csv).
+- Hay productos que se están acabando en las tiendas.
+- No se puede pedir todo a la vez.
+- Había que saber por dónde empezar.
 
 ## Cómo funciona
 
-```
-CSV crudos  →  SQLite (limpieza + análisis en SQL)  →  CSV final  →  Power BI (dashboard)
-data/raw       sql/                                    outputs/       dashboard/
-```
+1. Limpio los datos en SQLite.
+2. Calculo cuánto vende cada tienda por día.
+3. Calculo para cuántos días alcanza el stock.
+4. Marco lo urgente.
+5. Ordeno por la ganancia que se pierde si falta.
+6. Muestro la lista en Power BI.
 
-| Paso | Regla |
-|---|---|
-| Venta diaria | Unidades de julio a septiembre 2023 ÷ 92 |
-| Días de cobertura | Stock ÷ venta diaria |
-| Reponer ya | 7 días o menos |
-| Unidades a pedir | Venta diaria × 30 − stock |
-| Ganancia en riesgo por día | Venta diaria × (precio − costo) |
+## Reglas simples
 
-La consulta final: [sql/R11_lista_reposicion.sql](sql/R11_lista_reposicion.sql).
+- Venta diaria: unidades de julio a septiembre 2023 ÷ 92.
+- Reponer ya: el stock alcanza para 7 días o menos.
+- Cuánto pedir: lo necesario para tener 30 días.
+- Ganancia en riesgo: venta diaria × (precio − costo).
+
+## Ejemplo real
+
+Colorbuds en la tienda Puebla 1:
+
+| Dato | Valor |
+|---|---:|
+| Venta diaria | 4.9 unidades |
+| Stock | 11 unidades (unos 2 días) |
+| Unidades a pedir | 137 |
+| Costo de reponer | $957.63 |
+| Ganancia en riesgo por día | $39.22 |
+
+![Panel principal](./capturas/panel-principal.png)
+
+## Hallazgo principal
+
+**5 productos concentran la mitad de la ganancia en riesgo.**
+
+## Resultado
+
+| Total | Valor |
+|---|---:|
+| Reposiciones urgentes | 371 |
+| De ellas, ya en cero | 77 |
+| Costo de reponerlas | $163,410 |
+| Ganancia en riesgo por día | $2,229 |
+| Dinero en inventario (al costo) | $300,210 |
+
+| Producto | Ganancia en riesgo por día |
+|---|---:|
+| Colorbuds | $352 |
+| Playfoam | $205 |
+| Barrel O' Slime | $200 |
+| Etch A Sketch | $182 |
+| Lego Bricks | $179 |
+
+Empezaría por Colorbuds.
+
+La ganancia en riesgo es una estimación.
+Supone que sin stock la venta se pierde.
+
+## Qué aprendí
+
+- Escribir la pregunta en español antes de escribir SQL.
+- Preguntarme qué es cada renglón de la tabla final.
+
+## Detalle técnico completo
+
+> **Métricas, decisiones y datos están en [este documento](./docs/detalle-tecnico.md).**
+
+- Consultas: carpeta [sql](./sql). La final es [R11](./sql/R11_lista_reposicion.sql).
+- Lista completa: [lista_reposicion.csv](./outputs/lista_reposicion.csv).
+- Informe: [dashboard_maven_toys.pbix](./dashboard/dashboard_maven_toys.pbix).
 
 ## Datos
 
-- Fuente: [Maven Analytics – Mexico Toy Sales](https://mavenanalytics.io/data-playground/mexico-toy-sales) (dominio público).
-- 829,262 ventas entre ene-2022 y sep-2023, 35 productos, 50 tiendas y una foto del inventario.
-- Detalle: [diccionario](docs/diccionario_datos.md) · [calidad](docs/calidad_datos.md) · [decisiones](docs/decisiones.md) · [definiciones](docs/definiciones.md)
+- [Mexico Toy Sales, de Maven Analytics](https://mavenanalytics.io/data-playground/mexico-toy-sales) (dominio público).
 
-## Limitaciones
+## Autor
 
-- El inventario es **una foto**, no un historial, y no se sabe su fecha exacta.
-- La ganancia en riesgo es una estimación: supone que sin stock la venta se pierde y el cliente no compra otra cosa.
-- La venta diaria usa julio a septiembre, así que no anticipa la temporada alta de fin de año.
-- Los 7 y 30 días son supuestos; falta conocer cuánto tarda el proveedor en entregar.
-- 23 combinaciones tienda-producto con ventas recientes no tienen registro de inventario y quedan fuera de la lista.
+Erick Moreno, Ingeniero Industrial.
 
-## Siguiente paso
-
-Conectar Power BI directo a la base para que la lista se actualice sin exportar el CSV a mano.
-
-## Estructura
-
-| Carpeta | Contenido |
-|---|---|
-| `data/raw/` | CSV originales, sin tocar |
-| `data/maven_toys.db` | Base SQLite lista para consultar |
-| `sql/` | Scripts numerados en el orden en que se corren |
-| `outputs/` | Tabla final exportada para Power BI |
-| `dashboard/` | Informe de Power BI, tema de colores y captura |
-| `docs/` | Diccionario, calidad, decisiones, definiciones y retos |
+- GitHub: [eriecua](https://github.com/eriecua)
+- LinkedIn: [Erick Joel Moreno](https://www.linkedin.com/in/erickjoelmoreno)
