@@ -17,7 +17,7 @@ Cada reto se resuelve en `sql/` con su número. Al terminar uno, se marca ✅ y 
 - [x] ✅ **R8.** Venta diaria promedio por tienda y producto (últimos N días).
 - [x] ✅ **R9.** Días de cobertura = stock ÷ venta diaria.
 - [x] ✅ **R10.** Clasificar: Reponer ya / Pedir pronto / OK / Exceso.
-- [ ] **R11.** Costo de reponer y venta en riesgo → **tabla final** `outputs/lista_reposicion.csv`.
+- [x] ✅ **R11.** Costo de reponer y venta en riesgo → **tabla final** `outputs/lista_reposicion.csv`.
 
 ## Nivel 4: Presentar
 - [ ] **R12.** Exportar tablas finales y armar el dashboard (2 páginas).
